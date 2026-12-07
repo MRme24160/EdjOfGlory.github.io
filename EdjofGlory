@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fa;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            background: #1e3a8a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 15px;
+        }
+
+        .project {
+            padding: 15px;
+            margin: 15px 0;
+            background: #eff6ff;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        a {
+            color: #2563eb;
+        }
+
+        nav a {
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Edj Of Glory</h1>
+    <p>VA Project Manager | Voice Actress | Voice and Video Editor</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! My name is Edj Monesit.
+        I am passionate about technology,
+        web development, video editing, voice editing and voice acting.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <ul>
+        <li>HTML and CSS</li>
+        <li>JavaScript</li>
+        <li>Microsoft Office</li>
+        <li>Web Design</li>
+        <li>Problem Solving</li>
+        <li>Video And voice Editing</li>
+        <li>Dubbing</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project">
+        <h3>Project 1</h3>
+        <p>Description of your first project.</p>
+    </div>
+
+    <div class="project">
+        <h3>Project 2</h3>
+        <p>Description of your second project.</p>
+    </div>
+
+    <div class="project">
+        <h3>Project 3</h3>
+        <p>Description of your third project.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: emman.monesit.em@gmail.com</p>
+    <p>GitHub: <a href="https://github.com/yourusername">
+        My GitHub Profile</a></p>
+    <p>LinkedIn: Add your LinkedIn profile here.</p>
+</section>
+
+<footer>
+    <p>© 2026 EdjOfGlory | My Portfolio</p>
+</footer>
+
+</body>
+</html>
